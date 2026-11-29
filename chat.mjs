@@ -5,7 +5,7 @@ const API_URL = "http://localhost:11434/api/chat";
 const MODEL = "qwen2.5:1.5b";
 
 // Налаштування генерації
-let temperature = 0.2;
+let temperature = 0;
 
 // Системна інструкція
 const SYSTEM_PROMPT = `
