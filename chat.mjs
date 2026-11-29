@@ -110,11 +110,9 @@ async function main() {
       if (prompt === "/exit") {
         break;
       }
-
       // Очищення історії
       if (prompt === "/clear") {
         messages.splice(1);
-
         console.log("Історію очищено.");
 
         continue;
